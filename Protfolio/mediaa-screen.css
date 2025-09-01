@@ -1,0 +1,206 @@
+
+
+/* Your existing CSS remains same above... */
+
+/* ✅ Responsiveness */
+@media (max-width: 1200px) {
+  nav ul {
+    gap: 30px;
+  }
+
+  .card-1 {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .skills {
+    width: 90%;
+    max-width: 700px;
+  }
+
+  .projects {
+    width: 95%;
+  }
+
+  .contact {
+    width: 95%;
+  }
+}
+
+@media (max-width: 992px) {
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .logo img {
+    height: 80px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+  }
+
+  .intro {
+    width: 80%;
+    font-size: 18px;
+  }
+
+  .skills {
+    width: 80%;
+  }
+
+  .card-r-1, .card-r-2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card-1,
+  .project-card-2,
+  .project-card-3,
+  .project-card-4,
+  .project-card-5,
+  .project-card-6 {
+    margin: 20px 0;
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .form {
+    width: 90%;
+    max-width: 600px;
+  }
+
+  #name,
+  #email-2,
+  #text {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 32px;
+    padding-top: 100px;
+  }
+
+  .intro {
+    width: 90%;
+    font-size: 16px;
+    padding: 20px;
+  }
+
+  .skills {
+    width: 90%;
+    font-size: 16px;
+  }
+
+  .projects {
+    width: 95%;
+    font-size: 16px;
+  }
+
+  .contact {
+    width: 95%;
+    font-size: 16px;
+  }
+
+  .form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  #btn-form {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width:50px) and (max-width: 600px) {
+  nav ul a {
+    font-size: 16px;
+    padding: 6px;
+  }
+
+  .hero-section h1 {
+    font-size: 24px;
+  }
+
+  .intro {
+    font-size: 14px;
+    line-height: 22px;
+    overflow: scroll;
+  }
+
+  .skills h1 {
+    font-size: 20px;
+  }
+
+  .projects {
+    font-size: 14px;
+  }
+
+  .project-card-1,
+  .project-card-2,
+  .project-card-3,
+  .project-card-4,
+  .project-card-5,
+  .project-card-6 {
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  .form {
+    padding: 15px;
+  }
+
+  #name,
+  #email-2,
+  #text {
+    font-size: 14px;
+  }
+
+  #btn-form {
+    font-size: 16px;
+  }
+  .list-1, .list-2 {
+  margin-left: 10px;
+
+}
+.top-contact{
+  display: flex;
+}
+}
+
+
+
+
+/* Skills */
+.skills {
+  min-height: 400px;   /* base minimum */
+  height: auto;        /* auto expand */
+}
+
+/* Projects */
+.projects {
+  min-height: 500px;
+  height: auto;
+  padding-bottom: 30px; /* give breathing space */
+}
+
+/* Contact */
+.contact {
+  min-height: 500px;
+  height: auto;
+  padding-bottom: 30px;
+}
+
+/* Form inside contact */
+.form {
+  height: auto;
+  max-width: 600px;
+  width: 100%;
+}
